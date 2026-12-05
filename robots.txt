@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://moseswartooth.github.io/sitemap.xml
+Sitemap: https://darkpsychologyscience.github.io/sitemap.xml

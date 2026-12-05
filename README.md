@@ -1,5 +1,1 @@
-# Dark Psychology Science
-
-Public site for [Dark Psychology Science](https://moseswartooth.github.io/), hosted on GitHub Pages.
-
-Plain HTML and CSS. No build step is required to run the site.
+Redirects from the former MosesWartooth.github.io address to [https://darkpsychologyscience.github.io](https://darkpsychologyscience.github.io/).
